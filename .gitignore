@@ -1,0 +1,38 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets and local env
+.env
+.env.*
+
+# Runtime artifacts
+outputs/
+*.db
+*.sqlite
+*.sqlite3
+
+# Models
+models/*.pth
+gfpgan/weights/*.pth
+!gfpgan/weights/.gitkeep
+
+# Frontend artifacts
+frontend/node_modules/
+frontend/dist/
+
+# Training artifacts and local datasets
+data/
+!data/.gitkeep
+*.zip
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

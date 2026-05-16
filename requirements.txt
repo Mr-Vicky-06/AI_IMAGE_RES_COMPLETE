@@ -1,0 +1,23 @@
+# Core AI
+torch
+torchvision
+basicsr
+opencv-python
+numpy
+tqdm
+pyyaml
+tensorboard
+
+# Backend (FastAPI)
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+supabase
+httpx
+cloudinary
+realesrgan
+gfpgan
+celery
+redis
+slowapi

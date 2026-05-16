@@ -1,0 +1,67 @@
+<svg width="1600" height="980" viewBox="0 0 1600 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1600" y2="980" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070C18"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="acc3" x1="200" y1="200" x2="1400" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#007AFF"/>
+      <stop offset="1" stop-color="#7A5CFF"/>
+    </linearGradient>
+    <style>
+      .t1 { font: 700 26px 'Segoe UI', Arial, sans-serif; fill: #EEF4FF; }
+      .t2 { font: 500 18px 'Segoe UI', Arial, sans-serif; fill: #A9BCD9; }
+      .t3 { font: 700 20px 'Segoe UI', Arial, sans-serif; fill: #DCE8FF; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="980" fill="url(#bg3)"/>
+  <text x="80" y="84" class="t1">Lumina SR Production Architecture</text>
+  <text x="80" y="118" class="t2">Secure request path, inference pipeline, storage, and training ecosystem</text>
+
+  <rect x="90" y="180" width="300" height="110" rx="20" fill="#111C30" stroke="#2D405F"/>
+  <text x="140" y="242" class="t3">React Frontend</text>
+  <text x="130" y="268" class="t2">Auth, Upload, Compare, History</text>
+
+  <rect x="470" y="160" width="300" height="120" rx="20" fill="#111C30" stroke="#2D405F"/>
+  <text x="540" y="225" class="t3">FastAPI Gateway</text>
+  <text x="525" y="252" class="t2">Routes, Validation, CORS</text>
+
+  <rect x="470" y="330" width="300" height="120" rx="20" fill="#111C30" stroke="#2D405F"/>
+  <text x="545" y="395" class="t3">Auth Layer</text>
+  <text x="515" y="422" class="t2">JWT + bcrypt workflows</text>
+
+  <rect x="470" y="500" width="300" height="120" rx="20" fill="#111C30" stroke="#2D405F"/>
+  <text x="530" y="565" class="t3">Inference Engine</text>
+  <text x="510" y="592" class="t2">Mode-based processing</text>
+
+  <rect x="890" y="440" width="300" height="120" rx="20" fill="#111C30" stroke="#2D405F"/>
+  <text x="958" y="505" class="t3">Real-ESRGAN</text>
+  <text x="958" y="532" class="t2">x4 upscale path</text>
+
+  <rect x="890" y="600" width="300" height="120" rx="20" fill="#111C30" stroke="#2D405F"/>
+  <text x="980" y="665" class="t3">GFPGAN</text>
+  <text x="930" y="692" class="t2">Face restoration (optional)</text>
+
+  <rect x="1260" y="330" width="250" height="110" rx="20" fill="#111C30" stroke="#2D405F"/>
+  <text x="1335" y="392" class="t3">SQLite</text>
+  <text x="1305" y="418" class="t2">users + image_history</text>
+
+  <rect x="1260" y="500" width="250" height="110" rx="20" fill="#111C30" stroke="#2D405F"/>
+  <text x="1330" y="562" class="t3">outputs/</text>
+  <text x="1288" y="588" class="t2">enhanced image artifacts</text>
+
+  <rect x="90" y="710" width="1420" height="190" rx="24" fill="#101A2D" stroke="#2D405F"/>
+  <text x="130" y="760" class="t3">Training & Research Plane</text>
+  <text x="130" y="795" class="t2">auto_download.py -> prepare_data.py -> train_manager.py -> BasicSR config</text>
+  <text x="130" y="830" class="t2">research/esrgan_notes.ipynb and optional rust/pyo3 acceleration module</text>
+
+  <path d="M390 235H470" stroke="url(#acc3)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M620 280V330" stroke="url(#acc3)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M620 450V500" stroke="url(#acc3)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M770 560H890" stroke="url(#acc3)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1040 560V600" stroke="url(#acc3)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M770 390H1260" stroke="url(#acc3)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1190 500H1260" stroke="url(#acc3)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M770 560H1260" stroke="url(#acc3)" stroke-width="4" stroke-linecap="round"/>
+</svg>

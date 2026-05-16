@@ -1,0 +1,61 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#060B16"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="320" y1="220" x2="1280" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#007AFF"/>
+      <stop offset="1" stop-color="#7A5CFF"/>
+    </linearGradient>
+    <filter id="blur" x="-200" y="-200" width="2000" height="1300" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="90"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <ellipse cx="420" cy="180" rx="260" ry="170" fill="#007AFF" fill-opacity="0.25" filter="url(#blur)"/>
+  <ellipse cx="1220" cy="720" rx="300" ry="180" fill="#7A5CFF" fill-opacity="0.25" filter="url(#blur)"/>
+
+  <rect x="110" y="90" width="1380" height="720" rx="32" fill="#0B1220" stroke="#263246"/>
+  <rect x="110" y="90" width="1380" height="82" rx="32" fill="#101A2D"/>
+  <circle cx="156" cy="131" r="9" fill="#FF6B6B"/>
+  <circle cx="184" cy="131" r="9" fill="#FFD166"/>
+  <circle cx="212" cy="131" r="9" fill="#06D6A0"/>
+  <text x="260" y="138" fill="#D7E0F2" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Lumina SR Dashboard</text>
+
+  <rect x="170" y="214" width="860" height="120" rx="20" fill="#111C30" stroke="#2A3A55"/>
+  <text x="210" y="264" fill="#F5F9FF" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="700">Resolution, Redefined.</text>
+  <text x="210" y="302" fill="#9FB1D1" font-family="Segoe UI, Arial, sans-serif" font-size="21">AI super-resolution with secure workflows and production APIs</text>
+
+  <rect x="170" y="362" width="860" height="390" rx="24" fill="#0F1A2B" stroke="#2A3A55"/>
+  <rect x="190" y="382" width="820" height="60" rx="14" fill="#15243C"/>
+  <rect x="210" y="397" width="120" height="30" rx="15" fill="#F5F9FF"/>
+  <text x="240" y="417" fill="#0F172A" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Enhance</text>
+  <rect x="340" y="397" width="110" height="30" rx="15" fill="#22314D"/>
+  <text x="375" y="417" fill="#A9BCD9" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">History</text>
+
+  <rect x="210" y="472" width="380" height="250" rx="18" fill="#0D1625" stroke="#2E3F5C"/>
+  <rect x="610" y="472" width="380" height="250" rx="18" fill="#0D1625" stroke="#2E3F5C"/>
+  <line x1="600" y1="472" x2="600" y2="722" stroke="url(#accent)" stroke-width="4"/>
+  <circle cx="600" cy="597" r="17" fill="#EAF2FF" stroke="#0F172A" stroke-width="3"/>
+  <rect x="240" y="504" width="320" height="10" rx="5" fill="#2A3C5A"/>
+  <rect x="240" y="528" width="210" height="10" rx="5" fill="#2A3C5A"/>
+  <rect x="640" y="504" width="320" height="10" rx="5" fill="#2A3C5A"/>
+  <rect x="640" y="528" width="210" height="10" rx="5" fill="#2A3C5A"/>
+  <text x="240" y="575" fill="#9FB1D1" font-family="Segoe UI, Arial, sans-serif" font-size="16">Original</text>
+  <text x="640" y="575" fill="#9FB1D1" font-family="Segoe UI, Arial, sans-serif" font-size="16">Enhanced</text>
+
+  <rect x="1080" y="214" width="340" height="538" rx="24" fill="#111C30" stroke="#2A3A55"/>
+  <text x="1110" y="255" fill="#F5F9FF" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Pipeline Status</text>
+  <rect x="1110" y="285" width="280" height="74" rx="14" fill="#0F1A2B" stroke="#2D3D59"/>
+  <text x="1135" y="331" fill="#A9BCD9" font-family="Segoe UI, Arial, sans-serif" font-size="17">Auth: Active</text>
+  <rect x="1110" y="374" width="280" height="74" rx="14" fill="#0F1A2B" stroke="#2D3D59"/>
+  <text x="1135" y="420" fill="#A9BCD9" font-family="Segoe UI, Arial, sans-serif" font-size="17">Inference: Ready</text>
+  <rect x="1110" y="463" width="280" height="74" rx="14" fill="#0F1A2B" stroke="#2D3D59"/>
+  <text x="1135" y="509" fill="#A9BCD9" font-family="Segoe UI, Arial, sans-serif" font-size="17">History: Online</text>
+  <rect x="1110" y="552" width="280" height="74" rx="14" fill="#0F1A2B" stroke="#2D3D59"/>
+  <text x="1135" y="598" fill="#A9BCD9" font-family="Segoe UI, Arial, sans-serif" font-size="17">Model: Real-ESRGAN x4</text>
+  <rect x="1110" y="651" width="280" height="72" rx="18" fill="url(#accent)"/>
+  <text x="1170" y="695" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Production Ready</text>
+</svg>
